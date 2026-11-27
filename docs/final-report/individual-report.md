@@ -287,4 +287,4 @@ Slutkontroll
 
 [x] Inga lösenord, tokens, API-nycklar, personuppgifter eller andra skyddsvärda uppgifter finns i repositoryt. 
 
-[ ] Alla ändringar är committade och pushade till GitHub 
+[x] Alla ändringar är committade och pushade till GitHub 
