@@ -1,10 +1,10 @@
-Individuell slutrapport 
+# Individuell slutrapport 
 
-Namn: Joline Strömberg Projekt/team: Team 6 Datum: 2026-11-20 
+# Namn: Joline Strömberg Projekt/team: Team 6 Datum: 2026-11-20 
 
  
 
-1. Professionell sammanfattning 
+## 1. Professionell sammanfattning 
 
 Vi genomförde ett penetrationstest på webbapplikationen i syfte att identifiera säkerhetsbrister och undersöka vilka risker dessa kan innebära för organisationen.  
 
@@ -24,7 +24,7 @@ Ledningen behöver ta beslut om vilka resurser som ska prioriteras för säkerhe
 
  
 
-2. Kontext och avgränsning 
+## 2. Kontext och avgränsning 
 
 Syftet med vårt projekt var att undersöka säkerheten i en webbapplikation genom penetrationstestning och logganalys. Vi skulle identifiera säkerhetsbrister, undersöka vilka risker de kunde innebära och dokumentera resultaten för att kunna föreslå säkerhetsförbättringar. 
 
@@ -36,7 +36,7 @@ Underlaget vi använde var våra dokumenterade säkerhetsfynd, resultaten från 
 
  
 
-3. Mitt individuella bidrag 
+## 3. Mitt individuella bidrag 
 
 Under projektet arbetade vi mycket tillsammans i Team 6 och hjälptes åt med både Red Team och Blue Team arbetet där någon oftast delade sin skärm och visade medan vi andra följde med i processen, eller som jag själv med fördel av två skärmar, kunde delta praktiskt samtidigt. 
 
@@ -52,48 +52,48 @@ Eftersom mycket av arbetet genomfördes tillsammans så är det svårt att ident
 
  
 
-4. Viktigaste projektresultat och evidens 
+## 4. Viktigaste projektresultat och evidens 
 
-Bristande behörighetskontroll  
+## Bristande behörighetskontroll  
 
-Resultat  
+### Resultat  
 
 Webbapplikationen hade bristande behörighetskontroller. Det gjorde det möjligt för oss att komma åt administrativa funktioner utan att ha rätt behörighet för det. 
 
-Evidens 
+### Evidens 
 
 Fyndet finns dokumenterat i red team team 6 dokumentet under sektionen Broken Access Control med en beskrivning och skärmbilder.  
 
-Verksamhets- och säkerhetsbetydelse 
+### Verksamhets- och säkerhetsbetydelse 
 
 Konsekvensen kan bli att de administrativa funktionerna missbrukas eller att det kan leda till informationsläckage. 
 
-Rekommendation 
+### Rekommendation 
 
 Utvecklingsteamet bör förbättra behörighetskontrollerna genom att implementera serverbaserad behörighetskontroll. Detta bör prioriteras att åtgärdas snarast. 
 
-Kritiska säkerhetsbrister  
+## Kritiska säkerhetsbrister  
 
-Resultat  
+### Resultat  
 
 Webbapplikationen hade en SQL-injektionssårbarhet som gjorde det möjligt för oss att kringgå lösenordskontrollen när man ska logga in. 
 Den hade också en kommandoinjektionssårbarhet vilket gjorde det möjligt att köra operativsystemskommandon i det administrativa verktyget och som i sin tur gjorde det möjligt att läsa en root-skyddad fil. 
 
-Evidens 
+### Evidens 
 
 Fyndet finns dokumenterat i Redteam Team 6 dokumentet under sektionen fynd 2, fynd 3 och fynd 5 med beskrivningar och skärmbilder.  
 
-Verksamhets- och säkerhetsbetydelse 
+### Verksamhets- och säkerhetsbetydelse 
 
 Det innebär att obehöriga kan få åtkomst till skyddade delar i webbapplikationen utan rätt behörighet. Det skulle också kunna innebära en risk att obehöriga får tag i känslig information eller manipulerar känslig information.   
 
-Rekommendation 
+### Rekommendation 
 
 Utvecklingsteamet bör med högsta prioritet införa säkrare hantering av användarinmatning genom parameteriserade SQL-frågor, implementera minsta privilegium och serverbaserad kontroll av rättigheter, därefter verifiera att det har åtgärdats. 
 
  
 
-5. KPI:er och ledningsrapportering 
+## 5. KPI:er och ledningsrapportering 
 
 Jag valde tre KPI:er som handlar om kritiska säkerhetsbrister, spårbara angreppstyper och bekräftade åtgärdade säkerhetsbrister. Däremot bygger dessa resultat på en avgränsad målmiljö och visar inte hela organisationens säkerhetsläge. 
 
@@ -110,7 +110,7 @@ Sammanlagt hjälper konkreta mätvärden ledning och beslutsfattare att förstå
 
  
 
-6. Incidentrespons, post-mortem och förbättringsarbete 
+## 6. Incidentrespons, post-mortem och förbättringsarbete 
 
 Teamet genomförde ett penetrationstest mot en webbapplikation i en kontrollerad testmiljö. 
 
@@ -130,31 +130,31 @@ Organisationen bör bli bättre på att samla in och spara underlag samt köra s
 
  
 
-7. AI i säkerhetsarbetet 
+## 7. AI i säkerhetsarbetet 
 
 Jag använde främst chatGPT. Jag frågade om tips och dokumentmallar, jag bad den förklara sådant jag kanske inte förstod helt och bad den snygga till texter. Jag använde den också som bollplank. 
 
-Konkreta användningsfall 
+### Konkreta användningsfall 
 
 ChatGPT hjälpte till att skapa dokumentmallen för red team rapporten. Syftet var att skapa en snygg och strukturerad rapport men också en utgångspunkt för oss att arbeta från.  
 
-När AI var lämpligt 
+### När AI var lämpligt 
 
 Vid skapande av dokumentmallen tillförde den värde genom att ge oss en utgångspunkt på hur det kunde se ut. Det är lämpligt då det för det var enkelt att själv kontrollera om man vart nöjd med mallen. Det var nyttigt att spara tid på att inte behöva sitta och krångla med layouten. 
 
-När AI var olämpligt eller otillräckligt 
+### När AI var olämpligt eller otillräckligt 
 
 AI var otillräcklig på egen hand när man frågade om en klassificering på en sårbarhet, eftersom den inte har all information gällande vårt fall så som vi hade. 
 
-Verifiering och mänsklig kontroll 
+### Verifiering och mänsklig kontroll 
 
 När jag ställde en fråga om MITRE ATT&CK så kontrollerade jag faktan på MITRE ATT&CKs egen hemsida. 
 
-Risker och professionella gränser 
+### Risker och professionella gränser 
 
 Risken är att man får felaktig information om man inte är källkritisk, för AI kan vara väldigt duktig på att låta trovärdig. När man använder AI kan man inte förlita sig blint det den spottar ut, får du ut en kod du inte förstår, undersök vad den gör själv innan du kastar in den i systemet. Ska man be om råd eller be den förklara något så kan det vara lätt att kasta in känslig information. Se till att du förstår vad det är du kastar in, annars kan det snabbt bli informationsläckage. 
 
-Professionell slutsats 
+## Professionell slutsats 
 
 Jag tycker att AI är ett väldigt användbart hjälpmedel inom cybersäkerhet, men det är viktigt att förstå både möjligheter och begränsningar. Jag använder AI som ett bollplank, för att få saker förklarade och för att skapa dokumentation. Det har hjälpt mig att komma vidare i arbetet när jag inte riktigt vetat hur jag ska börja eller behövt förstå något bättre. Utanför skolans arbete så jag också använt AI för att koda små egna projekt eller felsöka när min dator krånglat. Vid felsökning av datorn har den kunnat komma med potentiella problem som jag sen har kunnat googla runt efter och göra mer efterforskning på.  
 
@@ -170,9 +170,9 @@ Arbetar man med AI på en arbetsplats så är det också viktigt enligt mig att 
 
 Kort och gott så skulle jag använda AI som stöd, bättre förståelse och effektivisering. Men med en källkritisk och undersökande anda, vara försiktig med vad jag lämnar ut, vara transparant och följa riktlinjer. Den får aldrig ersätta mitt eget kritiska tänkande. 
 
-8. Prioriterade rekommendationer 
+## 8. Prioriterade rekommendationer 
 
-1. Åtgärda kritiska säkerhetsbrister 
+### 1. Åtgärda kritiska säkerhetsbrister 
 
 Vad: Åtgärda de kritiska sårbarheterna, SQL-injektion först, sen kommandoinjektion och då blir det automatiskt svårare att komma åt skyddade serverfiler. 
 
@@ -182,7 +182,7 @@ Prioritet: Kritisk och bör åtgärdas först.
 
 Ansvarig: Utvecklingsteamet. 
 
-2. Förbättra behörighetskontrollerna 
+### 2. Förbättra behörighetskontrollerna 
 
 Vad: Implementera och förbättra behörighetskontroller på serversidan. 
 
@@ -192,7 +192,7 @@ Prioritet: Hög och bör åtgärdas snarast.
 
 Ansvarig: Utvecklingsteamet. 
 
-3. Inför återkommande säkerhetstester och dokumenterade omtester 
+### 3. Inför återkommande säkerhetstester och dokumenterade omtester 
 
 Vad: Genomföra säkerhetstester innan nya funktioner når produktion och verifiera att tidigare identifierade säkerhetsbrister har åtgärdats. 
 
@@ -204,14 +204,14 @@ Ansvarig: Utvecklingsteamet tillsammans med säkerhetsansvarig.
 
  
 
-9. Individuell reflektion 
+## 9. Individuell reflektion 
 
-Vad kan jag nu som jag inte kunde när kursen började? 
+### Vad kan jag nu som jag inte kunde när kursen började? 
 
 Jag har lärt mig att se hur flera sårbarheter kan hänga ihop och bli en hel attackkedja. 
 Som under penetrationstestet så kunde exempelvis bristande behörighetskontroll ge åtkomst till administrativa funktioner där man kunde använda kommandoinjektion. Två separata sårbarheter men blir en kedja tillsammans. 
 
-Vilket moment har förändrat mitt sätt att arbeta med cybersäkerhet mest? 
+### Vilket moment har förändrat mitt sätt att arbeta med cybersäkerhet mest? 
 
 Dokumentation, av två anledningar: 
 
@@ -219,12 +219,12 @@ Att det är så mycket enklare att arbeta under en längre period om allt dokume
 
 Att få eller ge ordentlig/mer dokumentation gör det lättare att arbeta för både mig och andra. 
 
-Vad skulle jag göra annorlunda om projektet började idag? 
+### Vad skulle jag göra annorlunda om projektet började idag? 
 
 Samma sak här, dokumentation. Jag skulle ha bett om mer dokumentation när jag kände att det behövdes. 
 Men också att dokumentera bättre själv, jag upplevde att vår dokumentation i teamet inte var tillräcklig, vilket resulterade i lite sämre rapportering än vad det hade kunnat bli. Vi borde ha haft ett gemensamt dokument där vi löpande skrev vem som gjort vad och när, så det hade jag gjort annorlunda om projektet började idag. Det hade dessutom gjort det lättare att konkret identifiera eget bidrag. 
 
-Vad tar jag med mig till LIA och min framtida yrkesroll? 
+### Vad tar jag med mig till LIA och min framtida yrkesroll? 
 
 Till framtiden inför både LIA och i yrkeslivet så tar jag med mig hur viktigt det är att kunna kommunicera till ledningen och andra icke tekniska personer på ett sätt så att de kan förstå utan att sätta sig in tekniskt, så att de kan prioritera och få en överblick av säkerhetsläget. Trots att jag tycker det är lite svårt, jag får bara öva och bli bättre på det.  
 
@@ -235,11 +235,11 @@ Jag vill också ta med mig att jag alltid kommer stöta på massa nya saker och 
 Jag kommer också ta med mig att olika säkerhetsbrister kan hänga ihop och bilda en attackkedja. Under vårt penetrationstest såg vi exempelvis hur bristande behörighetskontroller kunde ge åtkomst till administrativa funktioner där det sedan gick att utnyttja en kommandoinjektion. Jag kan inte alltid bedöma en sårbarhet ensam utan också fundera på hur det kan leda till andra säkerhetsincidenter om flera olika sårbarheter kombineras. 
 Jag har också blivit mer medveten om att en sårbarhet kan ha flera konsekvenser och att det inte betyder att alla konsekvenser är relevanta i just det enskilda fallet, utan jag måste skilja på vad som faktiskt gick att göra under penetrationstestet och vad som kanske skulle kunna gå att göra. 
 
-10. Källor och referenser 
+## 10. Källor och referenser 
 
-Red team dokumentet  
+[Redteam-rapport](Redteam%20team%206%20Joline.pdf)
 
-Blue team dokumentet 
+[Blueteam-rapport](Blueteam%20team.pdf)
 
 Föreläsningar  
 
