@@ -1,8 +1,8 @@
-Post-mortem, lessons learned och professionell sammanfattning 
+# Post-mortem, lessons learned och professionell sammanfattning 
 
  
 
-Händelse och avgränsning 
+## Händelse och avgränsning 
 
  
 
@@ -14,77 +14,77 @@ Jag hann aldrig hitta en säkerhetsbrist själv först i gruppen, men jag provad
 
  
 
-Lesson learned 1 
+## Lesson learned 1 
 
-Observation 
+### Observation 
 
 Under penetrationstestet upptäckte vi att det gick att få tillgång till funktioner och information på webbapplikationen som admin har tillgång till utan att vi hade admin behörighet. 
 
-Orsak 
+### Orsak 
 
 Webbapplikationen verifierade inte behörigheten tillräckligt på serversidan. 
 
-Konsekvens 
+### Konsekvens 
 
 Konsekvensen blev att vi kunde komma åt känsliga uppgifter och administrativa funktioner som vi inte ska ha tillgång till.  
 
-Förbättring 
+### Förbättring 
 
 Utvecklingsteamet bör förbättra och implementera behörighetskontroll på serversidans skyddade endpoints och följa minsta privilegium.  
 
-Uppföljning 
+### Uppföljning 
 
 Genomföra nya säkerhetstester efter implementering för att säkerställa att implementationen funkade för att säkra de skyddade endpoints som finns. 
 
-Lesson learned 2 
+## Lesson learned 2 
 
-Observation 
+### Observation 
 
 Under penetrationstestet så upptäckte vi att webbapplikationen var sårbar för SQL-injektion vilket gjorde att vi kunde kringgå lösenordskontrollen vid inloggning. 
 
-Orsak 
+### Orsak 
 
 Användarinmatning hanteras på ett osäkert sätt på serversidan vilket gjorde att den kunde manipulera SQL-logiken. 
 
-Konsekvens 
+### Konsekvens 
 
 Konsekvensen blev att vi fick åtkomst till känslig information och kunde tillsammans med andra säkerhetsbrister också nå en root-skyddad fil. 
 
-Förbättring 
+### Förbättring 
 
 Utvecklingsteamet bör implementera säker hantering av indata genom parametriserade SQL-frågor så att användarinmatningen behandlas som data utan att ändra SQL-logiken. 
 
-Uppföljning 
+### Uppföljning 
 
 Genomföra nya säkerhetstester efter implementering för att säkerställa att SQL-injektion inte kan användas för att kringgå lösenordskontrollen och komma åt känslig information. 
 
  
 
-Lesson learned 3 
+## Lesson learned 3 
 
-Observation 
+### Observation 
 
 Efter genomfört penetrationstest så kunde vi identifiera spår i loggarna från samtliga fem angreppstyper, men vi kunde inte verifiera om automatiska larm aktiverades. 
 
-Orsak 
+### Orsak 
 
 Det underlaget vi fick efter penetrationstestet innehöll inte tillräckligt med information om larm eller incidentrespons i realtid. 
 
-Konsekvens 
+### Konsekvens 
 
 Konsekvensen blev att vi inte kunde säkerställa om de genomförda angreppen utlöste larm så de kunde upptäckas och hanteras i realtid.  
 
-Förbättring 
+### Förbättring 
 
 I framtiden bör säkerhetsansvarig se till att testerna samt underlag också innefattar kontroll av automatiska larm och incidentrespons. 
 
-Uppföljning 
+### Uppföljning 
 
 Genomföra ett nytt penetrationstest där man också kontrollerar om larm utlöstes och vad som utlöstes för att kontrollera om det funkar, är rätt och relevant. Men också kontrollera att det når en människa som då har möjlighet att agera i en situation som inte är simulerad. 
 
  
 
-Professionell sammanfattning 
+# Professionell sammanfattning 
 
  
 
@@ -105,20 +105,25 @@ Ledningen behöver ta beslut om vilka resurser som ska prioriteras för säkerhe
 
  
 
+
+
+
+
+
 Kontroll före commit 
 
-[ ] Jag har avgränsat vilket intrångsförsök eller vilken incident mitt post- mortem gäller. 
+[x] Jag har avgränsat vilket intrångsförsök eller vilken incident mitt post- mortem gäller. 
 
-[ ] Jag har beskrivit min egen roll i incidentresponsen. 
+[x] Jag har beskrivit min egen roll i incidentresponsen. 
 
-[ ] Jag har formulerat tre tydliga lessons learned. 
+[x] Jag har formulerat tre tydliga lessons learned. 
 
-[ ] Jag skiljer på observation och bakomliggande orsak. 
+[x] Jag skiljer på observation och bakomliggande orsak. 
 
-[ ] Jag beskriver konsekvensen av varje lärdom. 
+[x] Jag beskriver konsekvensen av varje lärdom. 
 
-[ ] Varje lesson learned leder till en konkret förbättring och uppföljning. 
+[x] Varje lesson learned leder till en konkret förbättring och uppföljning. 
 
-[ ] Den professionella sammanfattningen fokuserar på resultat, risk och betydelse. 
+[x] Den professionella sammanfattningen fokuserar på resultat, risk och betydelse. 
 
-[ ] Texten är begriplig utan alla tekniska detaljer från projektet.
+[x] Texten är begriplig utan alla tekniska detaljer från projektet.
