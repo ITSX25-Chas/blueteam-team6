@@ -265,26 +265,26 @@ https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/
 
 Slutkontroll 
 
-[ ] Jag har tydligt beskrivit mitt eget bidrag och länkat till relevant underlag. 
+[x] Jag har tydligt beskrivit mitt eget bidrag och länkat till relevant underlag. 
 
-[ ] Mina viktigaste resultat stöds av evidens och källor. 
+[x] Mina viktigaste resultat stöds av evidens och källor. 
 
-[ ] Mina KPI:er är anpassade för en icke-teknisk beslutsfattare. 
+[x] Mina KPI:er är anpassade för en icke-teknisk beslutsfattare. 
 
-[ ] Mitt post-mortem leder till konkreta förbättringar och uppföljning. 
+[x] Mitt post-mortem leder till konkreta förbättringar och uppföljning. 
 
-[ ] Jag har beskrivit konkret AI-användning och självständigt värderat när AI är lämpligt eller olämpligt. 
+[x] Jag har beskrivit konkret AI-användning och självständigt värderat när AI är lämpligt eller olämpligt. 
 
-[ ] Jag har beskrivit hur AI-genererade resultat verifierades. 
+[x] Jag har beskrivit hur AI-genererade resultat verifierades. 
 
-[ ] Mina rekommendationer följer av analysen och är prioriterade. 
+[x] Mina rekommendationer följer av analysen och är prioriterade. 
 
-[ ] Den professionella sammanfattningen fungerar fristående. 
+[x] Den professionella sammanfattningen fungerar fristående. 
 
-[ ] Min individuella reflektion innehåller konkreta exempel. 
+[x] Min individuella reflektion innehåller konkreta exempel. 
 
-[ ] Källor, länkar och referenser fungerar. 
+[x] Källor, länkar och referenser fungerar. 
 
-[ ] Inga lösenord, tokens, API-nycklar, personuppgifter eller andra skyddsvärda uppgifter finns i repositoryt. 
+[x] Inga lösenord, tokens, API-nycklar, personuppgifter eller andra skyddsvärda uppgifter finns i repositoryt. 
 
 [ ] Alla ändringar är committade och pushade till GitHub 
